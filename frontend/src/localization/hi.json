@@ -1,0 +1,29 @@
+{
+  "dashboard": {
+    "greeting": "नमस्ते, {{name}}!",
+    "subtitle": "इन्वेंट्री प्रबंधित करने के लिए तैयार हैं?",
+    "totalItems": "कुल आइटम",
+    "lowStock": "कम स्टॉक",
+    "value": "मूल्य",
+    "quickActions": "त्वरित कार्रवाइयां",
+    "addItem": "आइटम जोड़ें",
+    "viewStock": "स्टॉक देखें",
+    "reorder": "पुनः व्यवस्थित करें",
+    "reports": "रिपोर्ट",
+    "aiInsight": "एआई इनसाइट",
+    "recentActivity": "हाल की गतिविधि"
+  },
+  "login": {
+    "title": "लॉग इन करें",
+    "mobile": "मोबाइल नंबर",
+    "password": "पासवर्ड",
+    "button": "लॉग इन करें",
+    "noAccount": "खाता नहीं है?",
+    "signup": "साइन अप करें"
+  },
+  "common": {
+    "continue": "जारी रखें",
+    "cancel": "रद्द करें",
+    "add": "जोड़ें"
+  }
+}

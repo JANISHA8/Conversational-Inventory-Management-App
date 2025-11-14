@@ -1,0 +1,23 @@
+[
+  {
+    "id": "supplier-1",
+    "name": "HUL Distributor",
+    "phone": "+919999988888",
+    "whatsapp": "+919999988888",
+    "supplies": ["item-dove-soap", "item-maggi"]
+  },
+  {
+    "id": "supplier-2",
+    "name": "Amul Dairy",
+    "phone": "+919999977777",
+    "whatsapp": "+919999977777",
+    "supplies": ["item-amul-butter", "item-amul-milk"]
+  },
+  {
+    "id": "supplier-3",
+    "name": "Britannia Foods",
+    "phone": "+919999966666",
+    "whatsapp": "+919999966666",
+    "supplies": ["item-parle-g"]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "dashboard": {
+    "greeting": "Hi, {{name}}!",
+    "subtitle": "Ready to manage inventory?",
+    "totalItems": "Total Items",
+    "lowStock": "Low Stock",
+    "value": "Value",
+    "quickActions": "Quick Actions",
+    "addItem": "Add Item",
+    "viewStock": "View Stock",
+    "reorder": "Reorder",
+    "reports": "Reports",
+    "aiInsight": "AI Insight",
+    "recentActivity": "Recent Activity"
+  },
+  "login": {
+    "title": "Login",
+    "mobile": "Mobile No",
+    "password": "Password",
+    "button": "Login",
+    "noAccount": "Don't have an account?",
+    "signup": "Signup"
+  },
+  "common": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "add": "Add"
+  }
+}

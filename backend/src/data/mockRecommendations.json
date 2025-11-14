@@ -1,0 +1,70 @@
+{
+  "keyInsights": [
+    {
+      "id": "insight-1",
+      "type": "stock_alert",
+      "title": "Stock Alert Prediction",
+      "message": "15 items will run out of stock in next 3 days",
+      "cta": "View Items",
+      "targetScreen": "ReorderAlerts"
+    },
+    {
+      "id": "insight-2",
+      "type": "demand_surge",
+      "title": "Demand Surge Expected",
+      "message": "Snacks category demand may increase by 35%",
+      "cta": "Stock Up",
+      "targetScreen": "Inventory"
+    },
+    {
+      "id": "insight-3",
+      "type": "slow_moving",
+      "title": "Slow Moving Items",
+      "message": "8 items haven't sold in 2 weeks",
+      "cta": "Review",
+      "targetScreen": "Inventory"
+    },
+    {
+      "id": "insight-4",
+      "type": "new_product",
+      "title": "New Product Opportunity",
+      "message": "Organic snacks trending in your area",
+      "cta": "Explore",
+      "targetScreen": "AiInsights"
+    }
+  ],
+  "stockFillingRecommendations": [
+    {
+      "id": "stock-1",
+      "name": "Maggi Noodles",
+      "reason": "Weekend demand",
+      "currentStock": 180,
+      "recommended": 70,
+      "trend": "up"
+    },
+    {
+      "id": "stock-2",
+      "name": "Parle G Biscuits",
+      "reason": "Consistent sales",
+      "currentStock": 245,
+      "recommended": 55,
+      "trend": "up"
+    }
+  ],
+  "newProductRecommendations": [
+    {
+      "id": "new-1",
+      "name": "Organic Oats",
+      "category": "Health Food",
+      "why": "Growing demand in locality",
+      "potential": "+15% profit margin"
+    },
+    {
+      "id": "new-2",
+      "name": "Sugar Free Products",
+      "category": "Health Food",
+      "why": "25% search increase",
+      "potential": "+20% profit margin"
+    }
+  ]
+}
